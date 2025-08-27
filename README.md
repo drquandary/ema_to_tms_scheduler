@@ -34,6 +34,16 @@ curl -s -X POST http://localhost:8000/api/process \
   -d '{"sample_id": 1, "value": 2.0}'
 ```
 
+## API Quick Reference
+
+- GET `/api/health` | `/api/v1/health`: Service health.
+- POST `/api/v1/ema/upload`: Upload EMA CSV for a participant.
+- POST `/api/v1/ema/process`: Process EMA for a date range.
+- GET `/api/v1/ema/participants`: List detected participants.
+- POST `/api/v1/mood/analyze`: Analyze mood patterns (with optional predictions).
+- GET `/api/v1/mood/trends/{participant_id}`: Mood trends summary.
+- POST `/api/v1/schedule/recommend`: Recommend TMS windows (if enabled).
+
 ## Contributor Quickstart
 
 ```bash

@@ -1,0 +1,77 @@
+[
+  {
+    "participant_id": "P001",
+    "name": "John Doe",
+    "protocol_type": "depression_treatment",
+    "sessions_per_week": 3,
+    "session_duration_minutes": 30,
+    "preferred_times": [[1, "09:00:00", "12:00:00"], [3, "14:00:00", "17:00:00"], [4, "10:00:00", "15:00:00"]],
+    "blackout_periods": [],
+    "priority": "standard",
+    "mood_based_scheduling": true,
+    "contact_info": {
+      "email": "john.doe@example.com",
+      "phone": "+1-555-0123"
+    }
+  },
+  {
+    "participant_id": "P002",
+    "name": "Jane Smith",
+    "protocol_type": "anxiety_treatment",
+    "sessions_per_week": 2,
+    "session_duration_minutes": 45,
+    "preferred_times": [[0, "10:00:00", "15:00:00"], [2, "10:00:00", "15:00:00"], [4, "10:00:00", "15:00:00"]],
+    "blackout_periods": [],
+    "priority": "high",
+    "mood_based_scheduling": true,
+    "contact_info": {
+      "email": "jane.smith@example.com",
+      "phone": "+1-555-0456"
+    }
+  },
+  {
+    "participant_id": "P003",
+    "name": "Bob Johnson",
+    "protocol_type": "depression_treatment",
+    "sessions_per_week": 3,
+    "session_duration_minutes": 30,
+    "preferred_times": [[1, "08:00:00", "11:00:00"], [3, "08:00:00", "11:00:00"], [4, "13:00:00", "17:00:00"]],
+    "blackout_periods": [],
+    "priority": "standard",
+    "mood_based_scheduling": false,
+    "contact_info": {
+      "email": "bob.johnson@example.com",
+      "phone": "+1-555-0789"
+    }
+  },
+  {
+    "participant_id": "P004",
+    "name": "Alice Brown",
+    "protocol_type": "ptsd_treatment",
+    "sessions_per_week": 4,
+    "session_duration_minutes": 40,
+    "preferred_times": [[0, "09:00:00", "16:00:00"], [1, "09:00:00", "16:00:00"], [2, "09:00:00", "16:00:00"], [3, "09:00:00", "16:00:00"], [4, "09:00:00", "16:00:00"]],
+    "blackout_periods": [],
+    "priority": "high",
+    "mood_based_scheduling": true,
+    "contact_info": {
+      "email": "alice.brown@example.com",
+      "phone": "+1-555-0012"
+    }
+  },
+  {
+    "participant_id": "P005",
+    "name": "Charlie Wilson",
+    "protocol_type": "depression_treatment",
+    "sessions_per_week": 2,
+    "session_duration_minutes": 35,
+    "preferred_times": [[2, "14:00:00", "18:00:00"], [4, "14:00:00", "18:00:00"]],
+    "blackout_periods": [],
+    "priority": "low",
+    "mood_based_scheduling": true,
+    "contact_info": {
+      "email": "charlie.wilson@example.com",
+      "phone": "+1-555-0345"
+    }
+  }
+]

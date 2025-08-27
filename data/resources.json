@@ -1,0 +1,137 @@
+[
+  {
+    "resource_id": "TMS001",
+    "resource_type": "tms_machine",
+    "name": "TMS Machine Alpha",
+    "availability_hours": {
+      "0": [["08:00:00", "18:00:00"]],
+      "1": [["08:00:00", "18:00:00"]],
+      "2": [["08:00:00", "18:00:00"]],
+      "3": [["08:00:00", "18:00:00"]],
+      "4": [["08:00:00", "18:00:00"]]
+    },
+    "capabilities": ["standard_tms", "intensive_tms", "theta_burst"],
+    "location": "Room A",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "TMS002",
+    "resource_type": "tms_machine",
+    "name": "TMS Machine Beta",
+    "availability_hours": {
+      "0": [["09:00:00", "17:00:00"]],
+      "1": [["09:00:00", "17:00:00"]],
+      "2": [["09:00:00", "17:00:00"]],
+      "3": [["09:00:00", "17:00:00"]],
+      "4": [["09:00:00", "17:00:00"]]
+    },
+    "capabilities": ["standard_tms", "repetitive_tms"],
+    "location": "Room B",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "ROOM001",
+    "resource_type": "treatment_room",
+    "name": "Treatment Room A",
+    "availability_hours": {
+      "0": [["08:00:00", "18:00:00"]],
+      "1": [["08:00:00", "18:00:00"]],
+      "2": [["08:00:00", "18:00:00"]],
+      "3": [["08:00:00", "18:00:00"]],
+      "4": [["08:00:00", "18:00:00"]]
+    },
+    "capabilities": ["tms_compatible", "comfortable_seating", "noise_isolation"],
+    "location": "Building 1, Floor 2",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "ROOM002",
+    "resource_type": "treatment_room",
+    "name": "Treatment Room B",
+    "availability_hours": {
+      "0": [["09:00:00", "17:00:00"]],
+      "1": [["09:00:00", "17:00:00"]],
+      "2": [["09:00:00", "17:00:00"]],
+      "3": [["09:00:00", "17:00:00"]],
+      "4": [["09:00:00", "17:00:00"]]
+    },
+    "capabilities": ["tms_compatible", "comfortable_seating"],
+    "location": "Building 1, Floor 2",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "ROOM003",
+    "resource_type": "treatment_room",
+    "name": "Assessment Room",
+    "availability_hours": {
+      "0": [["08:00:00", "18:00:00"]],
+      "1": [["08:00:00", "18:00:00"]],
+      "2": [["08:00:00", "18:00:00"]],
+      "3": [["08:00:00", "18:00:00"]],
+      "4": [["08:00:00", "18:00:00"]]
+    },
+    "capabilities": ["assessment", "consultation", "comfortable_seating"],
+    "location": "Building 1, Floor 1",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "DOC001",
+    "resource_type": "clinician",
+    "name": "Dr. Sarah Smith",
+    "availability_hours": {
+      "0": [["09:00:00", "17:00:00"]],
+      "1": [["09:00:00", "17:00:00"]],
+      "2": [["09:00:00", "17:00:00"]],
+      "3": [["09:00:00", "17:00:00"]],
+      "4": [["09:00:00", "17:00:00"]]
+    },
+    "capabilities": ["tms_therapy", "assessment", "consultation", "depression_specialist"],
+    "location": "Building 1",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "DOC002",
+    "resource_type": "clinician",
+    "name": "Dr. Michael Johnson",
+    "availability_hours": {
+      "0": [["08:30:00", "16:30:00"]],
+      "1": [["08:30:00", "16:30:00"]],
+      "2": [["08:30:00", "16:30:00"]],
+      "3": [["08:30:00", "16:30:00"]],
+      "4": [["08:30:00", "16:30:00"]]
+    },
+    "capabilities": ["tms_therapy", "anxiety_specialist", "ptsd_treatment"],
+    "location": "Building 1",
+    "max_concurrent_sessions": 1
+  },
+  {
+    "resource_id": "TECH001",
+    "resource_type": "technician",
+    "name": "Lisa Anderson",
+    "availability_hours": {
+      "0": [["08:00:00", "18:00:00"]],
+      "1": [["08:00:00", "18:00:00"]],
+      "2": [["08:00:00", "18:00:00"]],
+      "3": [["08:00:00", "18:00:00"]],
+      "4": [["08:00:00", "18:00:00"]]
+    },
+    "capabilities": ["tms_operation", "equipment_maintenance", "patient_support"],
+    "location": "Building 1",
+    "max_concurrent_sessions": 2
+  },
+  {
+    "resource_id": "TECH002",
+    "resource_type": "technician",
+    "name": "Robert Davis",
+    "availability_hours": {
+      "0": [["10:00:00", "18:00:00"]],
+      "1": [["10:00:00", "18:00:00"]],
+      "2": [["10:00:00", "18:00:00"]],
+      "3": [["10:00:00", "18:00:00"]],
+      "4": [["10:00:00", "18:00:00"]]
+    },
+    "capabilities": ["tms_operation", "patient_support"],
+    "location": "Building 1",
+    "max_concurrent_sessions": 2
+  }
+]
