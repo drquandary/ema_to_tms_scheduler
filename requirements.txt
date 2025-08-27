@@ -1,5 +1,68 @@
+# Core web framework
 fastapi
 uvicorn
-pandas
 pydantic
+
+# Data processing and analysis
+pandas
+numpy
+scikit-learn
+scipy
+
+# Calendar and scheduling
+google-api-python-client
+google-auth-oauthlib
+google-auth
+python-dateutil
+icalendar
+exchangelib
+
+# Database and storage
+sqlalchemy
+alembic
+databases[postgresql]
+redis
+
+# Data visualization and analysis
+matplotlib
+seaborn
+plotly
+
+# Machine learning for mood analysis
+tensorflow
+torch
+transformers
+spacy
+
+# EMA platform integrations
+requests
+httpx
+aiohttp
+
+# Notification and communication
+twilio
+sendgrid
+python-telegram-bot
+
+# Configuration and environment
+python-dotenv
+pyyaml
+
+# Testing and development
 pytest
+pytest-asyncio
+pytest-mock
+factory-boy
+faker
+
+# Monitoring and logging
+structlog
+sentry-sdk
+
+# Async task processing
+celery
+kombu
+
+# Time series analysis
+statsmodels
+prophet
